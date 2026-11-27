@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 const title = "Clarence John Villanueva | Technical Support & Electronics Engineering";
-const description = "Portfolio of Clarence John Villanueva, an academically complete Electronics Engineering graduate from Batch 2026 with experience in technical support, security systems, customer service, and operations.";
+const description = "Portfolio of Clarence John Villanueva, an Electronics Engineering graduate from Batch 2026 with experience in technical support, security systems, customer service, and operations.";
 const metadataBase = new URL("https://clarence-villanueva-portfolio.vercel.app");
 
 export const metadata: Metadata = {

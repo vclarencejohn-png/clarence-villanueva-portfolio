@@ -181,3 +181,45 @@ footer{background:#061722e8;border-color:#326879;color:#96b5c0}.project-content 
 @media(max-width:560px){.jarvis-sequence{grid-template-columns:1fr auto}.jarvis-sequence>div{order:3;grid-column:1/-1}.jarvis-sequence b{font-size:6px}.diagnostic-panel{grid-template-columns:1fr}.diagnostic-score{width:110px;margin:auto}.diagnostic-lines>div{grid-template-columns:1fr 62px 28px}.project-signals,.handshake-grid,.recruiter-facts,.recruiter-actions{grid-template-columns:1fr}.project-signals>a{min-height:132px}.recruiter-actions a{padding:11px}.jarvis-dossier>header{padding:12px}}
 @media(prefers-reduced-motion:reduce){.jarvis-dossier,.jarvis-dossier:before,.diagnostic-score.loading,.diagnostic-lines>div{animation:none}.diagnostic-lines>div{opacity:1}.diagnostic-lines em{transition:none}}
 
+.nav-shell a:focus-visible {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .nav-shell {
+    position: fixed;
+    z-index: 10;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    height: auto;
+    margin: 0;
+    padding: 10px 16px 0;
+  }
+
+  .nav-shell nav {
+    display: flex;
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: space-between;
+    gap: 4px;
+    margin: 0;
+  }
+
+  .nav-shell nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 4px;
+    letter-spacing: 0.04em;
+  }
+
+  main > section[id]:not(#top) {
+    scroll-margin-top: 100px;
+  }
+
+  .hero {
+    padding-top: 120px;
+  }
+}
+

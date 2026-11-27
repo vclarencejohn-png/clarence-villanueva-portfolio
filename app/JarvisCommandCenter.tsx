@@ -153,8 +153,8 @@ export default function JarvisCommandCenter() {
       </div>}
 
       {panel === 'recruiter' && <div className="recruiter-panel">
-        <div className="recruiter-intro"><span>60-SECOND CANDIDATE BRIEF</span><h3>Clarence Villanueva</h3><p>Academically complete Electronics Engineering graduate combining hands-on technical support, IoT systems, customer service, and AI-assisted development.</p></div>
-        <div className="recruiter-facts"><article><span>EDUCATION</span><b>BSECE · Batch 2026</b></article><article><span>RECENT EXPERIENCE</span><b>240-hour MTECH internship</b></article><article><span>PROOF OF WORK</span><b>2 live technical projects</b></article><article><span>AVAILABILITY</span><b>Remote · Hybrid · On-site</b></article></div>
+        <div className="recruiter-intro"><span>60-SECOND CANDIDATE BRIEF</span><h3>Clarence Villanueva</h3><p>Electronics Engineering graduate combining hands-on technical support, IoT systems, customer service, and AI-assisted development.</p></div>
+        <div className="recruiter-facts"><article><span>EDUCATION</span><b>BSECE · Class of 2026</b></article><article><span>RECENT EXPERIENCE</span><b>240-hour MTECH internship</b></article><article><span>PROOF OF WORK</span><b>2 live technical projects</b></article><article><span>AVAILABILITY</span><b>Remote · Hybrid · On-site</b></article></div>
         <div className="recruiter-skills"><span>Electronics</span><span>Technical Support</span><span>IoT</span><span>Networking</span><span>Security Systems</span><span>AI-Assisted Development</span></div>
         <div className="recruiter-actions"><a href="/clarence-villanueva-resume.pdf" download>Download resume ↓</a><a href="#projects">View projects ↗</a><a href="mailto:vclarencejohn@gmail.com">Contact Clarence ↗</a></div>
       </div>}
